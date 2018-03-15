@@ -1,3 +1,4 @@
+# 2018-03-15
 # Vad har jag gjort?
 Idag har jag tänkt på min projekt ide, jag kom fram till att jag ska göra ett forum
 Jag har också börjat skissa på ett gränssnitt i Adobe Xd. Jag har också fixat med Github och gjort filstrukturen för mappen.
