@@ -4,4 +4,4 @@ Jag har också börjat skissa på ett gränssnitt i Adobe Xd. Jag har också fix
 # Vad hade jag problem med?
 Problem som jag stötte på var hur jag skulle införa en många till många relation på ett forum, jag löste detta genom att bestämma att jag ska göra en vän lista och att man kan lägga till vänner för att då skapa en många till många relation.
 # Vad ska jag göra nästa gång?
-Nästa lektion ska jag göra klart skissen och börja med att koda forumet. 
+Nästa lektion ska jag göra klart skissen och göra klart projektbeskrivningen med ER-diagram, relations-diagram osv.
