@@ -6,3 +6,11 @@ Jag har också börjat skissa på ett gränssnitt i Adobe Xd. Jag har också fix
 Problem som jag stötte på var hur jag skulle införa en många till många relation på ett forum, jag löste detta genom att bestämma att jag ska göra en vän lista och att man kan lägga till vänner för att då skapa en många till många relation.
 # Vad ska jag göra nästa gång?
 Nästa lektion ska jag göra klart skissen och göra klart projektbeskrivningen med ER-diagram, relations-diagram osv.
+
+# 2018-03-22
+# Vad har jag gjort?
+Idag har jag gjort klart min skiss i Xd jag har också börjat med att skriva login systemet och installerat gems och startat webbservern
+# Vad hade jag problem med?
+Stötte inte på några problem idag.
+# Vad ska jag göra nästa gång?
+Nästa gång ska jag göra klart login systemet och börja med att skapa gränssnittet i html om jag har tid över ska jag också börja med mina andra routes.
