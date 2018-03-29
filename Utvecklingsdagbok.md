@@ -14,3 +14,11 @@ Idag har jag gjort klart min skiss i Xd jag har också börjat med att skriva lo
 Stötte inte på några problem idag.
 # Vad ska jag göra nästa gång?
 Nästa gång ska jag göra klart login systemet och börja med att skapa gränssnittet i html om jag har tid över ska jag också börja med mina andra routes.
+
+# 2018-03-29
+# Vad har jag gjort?
+Denna gång jobbade jag med att göra ett ER-diagram och två olika sekvens diagram för att logga in och att lägga till en vän. Jag fixade också klart mina vyer och började med att skriva min projekt beskrivning.
+# Vad hade jag problem med?
+Det var svårt att skriva sekvens diagram eftersom jag inte hade gjort det på ett tag så jag var tvungen att repetera för att kunna göra dem.
+# Vad ska jag göra nästa gång?
+Nästa gång ska jag skriva filstrukturen och en avancerad projekt beskrivning och börja med att koda hemsidan. 
