@@ -22,3 +22,11 @@ Denna gång jobbade jag med att göra ett ER-diagram och två olika sekvens diag
 Det var svårt att skriva sekvens diagram eftersom jag inte hade gjort det på ett tag så jag var tvungen att repetera för att kunna göra dem.
 # Vad ska jag göra nästa gång?
 Nästa gång ska jag skriva filstrukturen och en avancerad projekt beskrivning och börja med att koda hemsidan. 
+
+# 2018-04-12
+# Vad har jag gjort?
+Denna lektion har jag gjort klart filstrukturen och projektbeskrivningen. Jag har också börjat koda och gjort klart min header i layouten. 
+# Vad hade jag problem med?
+Stötte inte på några problem idag.
+# Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta med koden, lägga in ett js script som gör en popup för inloggningen. 
