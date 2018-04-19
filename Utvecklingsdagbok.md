@@ -30,3 +30,12 @@ Denna lektion har jag gjort klart filstrukturen och projektbeskrivningen. Jag ha
 Stötte inte på några problem idag.
 # Vad ska jag göra nästa gång?
 Nästa gång ska jag fortsätta med koden, lägga in ett js script som gör en popup för inloggningen. 
+
+# 2018-04-19
+# Vad har jag gjort?
+Denna lektion har jag gjort tre stycken popups för registrering, login och för att skapa en post. Jag har också gjort klart mitt inloggningssystem och fixat med postsen för huvudsidan. 
+# Vad hade jag problem med?
+Jag fick några problem med popupsen med jquery då det inte funkade men löste detta genom att fixa med nya slim filer.
+# Vad ska jag göra nästa gång?
+Nästa gång ska jag fixa få att man kan skapa posts och sen göra kommentarer. 
+
