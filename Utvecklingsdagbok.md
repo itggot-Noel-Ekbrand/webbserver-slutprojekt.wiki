@@ -37,5 +37,13 @@ Denna lektion har jag gjort tre stycken popups för registrering, login och för
 # Vad hade jag problem med?
 Jag fick några problem med popupsen med jquery då det inte funkade men löste detta genom att fixa med nya slim filer.
 # Vad ska jag göra nästa gång?
-Nästa gång ska jag fixa få att man kan skapa posts och sen göra kommentarer. 
+Nästa gång ska jag fixa få att man kan skapa posts och sen göra kommentarer.
+
+# 2018-04-26
+# Vad har jag gjort?
+Denna lektion har jag gjort så att man kan posta posts och kommentarer på mitt forum. 
+# Vad hade jag problem med?
+Det uppstod flera problem, framförallt med att navigera runt i databasen och hämta ut olika värden i slim med hjälp av loopar, jag löste detta genom att göra dubbel loopar för att visa kommentarer. 
+# Vad ska jag göra nästa gång?
+Nästa gång ska jag fixa alla buggar med att skapa kommentarer, som att alla kommentarer visas på alla posts osv. Jag ska också börja med att göra min friendlist.
 
