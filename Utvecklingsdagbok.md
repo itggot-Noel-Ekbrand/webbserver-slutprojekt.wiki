@@ -47,3 +47,12 @@ Det uppstod flera problem, framförallt med att navigera runt i databasen och h�
 # Vad ska jag göra nästa gång?
 Nästa gång ska jag fixa alla buggar med att skapa kommentarer, som att alla kommentarer visas på alla posts osv. Jag ska också börja med att göra min friendlist.
 
+
+# 2018-05-03
+# Vad har jag gjort?
+Under denna lektion och tiden efter lektionen har jag fixat alla buggar med mina kommentarer, de funkar nu som de ska jag har också lagt till en vän lista för att ha en många till många relation. Jag har också lagt till att man kan se vem som har gjort en post. Jag skapade också en module för min funktion som hittar vem man är vän med, för att kunna använda denna två gånger för att kunna se om man redan hade lagt till någon som vän. 
+# Vad hade jag problem med?
+Problemen som uppkom var ganska många, att göra modulen var ganska svårt då jag inte visste mycket om hashar men lyckades efter att jag lärde mig om dem. Var lite problematiskt med att visa vem som skapat postsen men lyckadess tillslut.
+
+# Vad ska jag göra nästa gång?
+Ingenting :)
